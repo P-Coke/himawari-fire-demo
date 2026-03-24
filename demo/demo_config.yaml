@@ -1,0 +1,28 @@
+roi:
+  mode: pixel
+  pixel_window: [2500, 3000, 3000, 3500]
+
+cloud:
+  day_soz_threshold_deg: 85.0
+  day_reflectance_high: 0.9
+  day_reflectance_mid: 0.7
+  cold_cloud_bt15_k: 265.0
+  warm_cloud_bt15_k: 285.0
+
+history:
+  dir: demo/history
+  max_frames: 72
+
+algorithm:
+  potential:
+    zbt07_min: 0.85
+    zbt74_min: 1.6
+  sustained:
+    max_drop_k: 8.0
+  classification:
+    cloud_edge_pixels: 2
+    noise_bt07_excess_k: 20.0
+
+service:
+  poll_seconds: 30
+  retry_failed: false
