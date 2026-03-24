@@ -27,7 +27,6 @@
 ## 目录说明
 
 - [demo](D:\Project\Fire-Detect\demo)：当前可运行的服务化 demo
-- [简化版说明.md](D:\Project\Fire-Detect\简化版说明.md)：当前 MVP 设计依据
 - `external/`：建议本地按需克隆 `himawari-downloader` 与 `himawari_hsd2nc`，不作为本仓库首版提交内容
 
 ## 目录结构
@@ -42,7 +41,6 @@ himawari-fire-demo/
 │  ├─ history/
 │  ├─ output_service/
 │  └─ failed/
-├─ 简化版说明.md
 └─ README.md
 ```
 
@@ -137,7 +135,6 @@ himawari-fire-demo/
 │  ├─ history/
 │  ├─ output_service/
 │  └─ failed/
-├─ 简化版说明.md
 └─ README.md
 ```
 
